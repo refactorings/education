@@ -1,184 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-180076082-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-180076082-1');
-</script>
-
-  <title>CSEE&amp;T 2024 Experiment</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-  <style>
-   div.box{
-text.align: center;
-}
-
-/* Remove the navbar's default margin-bottom and rounded borders */ 
-    .navbar {
-      margin-bottom: 0;
-      border-radius: 0;
-    }
-
-        .button {
-    background-color: #555555;;
-    border: none;
-    color: white;
-    padding: 15px 32px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 16px;
-    margin: 4px 2px;
-    cursor: pointer;
-    border-radius: 8px;
-}
-
-    /* Add a gray background color and some padding to the footer */
-    footer {
-      background-color: #f2f2f2;
-      padding: 25px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSEE&amp;T 2024 Experiment</title>
+<meta name="description" content="Research questions and findings from the CSEE&amp;T 2024 experiment.">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<nav class="navbar navbar-inverse">
-  <div class="container-fluid">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-    </div>
-    <div class="collapse navbar-collapse" id="myNavbar">
-      <ul class="nav navbar-nav">
-        <li class="active"><a href="CSEET2024.html">Home</a></li>
-        <li class="active"><a href="CSEET2024experiment.html">Experiment</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
-
-<div class="jumbotron">
-  <div class="container text-center">
-    <h1>Cultivating Software Quality Improvement in the Classroom: An Experience with ChatGPT</h1>
-  </div>
-</div>
-
-
-<blockquote><h2>Research Questions and Findings</h2></blockquote>
-
-<blockquote><strong>RQ1. What PMD-related problems are typically selected by students?</strong></blockquote>
-<blockquote><p>Among the 1,230 analyzed issues, the
-most common PMD ruleset category concerns ‘Code Style’,
-representing 32.3% of the issues.</p></blockquote>
-<div class="container text-center">    
-  <br>
-<div class="container">    
-  <div class="row">
-    <div class="col-sm-12">
-      <div class="panel panel-primary">
-        <div class="panel-heading">
-  <!--<a href="https://github.com/ops4j/org.ops4j.pax.runner/commit/ffb106d0b79505acb6344dffc10660226b12d69a">Click here to view on GitHub</a>-->
-</div>
-        <div class="panel-body"><img src="./Images/RQ1.png" class="img-responsive" style="width:100%" alt="Image"></div>
-        <div class="panel-footer"></div>
-      </div>
-    </div>
-  </div>
-</div>
-</div>
-
-
-<hr>
-
-<blockquote><strong>RQ2. What type of issues typically takes longer to be fixed?</strong></blockquote>
-<blockquote><p>‘Design’ PMD ruleset category takes longer to
-resolve. Unlike other PMD category, this requires going beyond one or few instructions, and ChatGPT has a limited
-understanding of the broader context and entirety of the
-codebase.</p></blockquote>
-<div class="container text-center">    
-  <br>
-<div class="container">    
-  <div class="row">
-    <div class="col-sm-12">
-      <div class="panel panel-primary">
-        <div class="panel-heading">
-  <!--<a href="https://github.com/ops4j/org.ops4j.pax.runner/commit/ffb106d0b79505acb6344dffc10660226b12d69a">Click here to view on GitHub</a>-->
-</div>
-        <div class="panel-body"><img src="./Images/RQ2.png" class="img-responsive" style="width:100%" alt="Image"></div>
-        <div class="panel-footer"></div>
-      </div>
-    </div>
-  </div>
-</div>
-</div><hr>
-
-<blockquote><strong>RQ3. To what extent was ChatGPT successful in addressing the students' debugging needs?</strong></blockquote>
-
-<blockquote><p>Overall, this assignment helps cultivate ana-
-lytical and critical thinking skills as students engage in the
-debugging process. In addition, it teaches students to be skep-
-tical towards the use of ChatGPT by shedding light on the
-limitations of ChatGPT in identifying and solving problems.
-It highlights the importance of incorporating other tradi-
-tional static analysis tools and techniques to improve the
-accuracy and efficiency of their predictions. Furthermore, the
-involvement of a human-in-the-loop, capable of comprehend-
-ing code, can be highly valuable and desirable.</p>
-</blockquote>
-<div class="container">
-  <div class="row">
-    <div class="col-sm-6">
-      <div class="panel panel-primary">
-        <div class="panel-heading">Zero shot learning example
-</div>
-        <div class="panel-body"><img src="./Images/zero-shot.png" class="img-responsive" style="width:100%" alt="Image"></div>
-        <div class="panel-footer"></div>
-      </div>
-    </div>
-    <div class="col-sm-6">
-      <div class="panel panel-primary">
-        <div class="panel-heading">One shot learning example
-</div>
-        <div class="panel-body"><img src="./Images/one-shot.png" class="img-responsive" style="width:100%" alt="Image"></div>
-        <div class="panel-footer"></div>
-   </div>
-    </div>
-<div class="col-sm-6">
-      <div class="panel panel-primary">
-        <div class="panel-heading">Few shot learning example
-</div>
-        <div class="panel-body"><img src="./Images/few-shot.png" class="img-responsive" style="width:100%" alt="Image"></div>
-        <div class="panel-footer"></div>
-      </div>
-    </div>
-  </div>
-</div>
-</div><hr>
-
-<div style="text-align: center" >
-
-</div>
-</div>
-</div><br>
-
-
-
-
-
-<footer class="container-fluid text-center">
-</footer>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Computing Education Research</a>
+<nav aria-label="Main"><a href="index.html">Core research</a><a href="https://smilevo.github.io/self-affirmed-refactoring/">Other research</a></nav>
+</div></header>
+<main id="main">
+<section class="hero small"><div class="wrap narrow"><h1>Cultivating Software Quality Improvement in the Classroom: An Experience with ChatGPT</h1><p class="links"><a href="CSEET2024.html">Overview</a><a href="CSEET2024experiment.html" aria-current="page">Experiment</a></p></div></section>
+<article class="wrap narrow"><h2>Research questions and findings</h2>
+<h3>RQ1. What PMD-related problems are typically selected by students?</h3><p>Among the 1,230 analyzed issues, the most common PMD ruleset category concerns ‘Code Style’, representing 32.3% of the issues.</p><figure><a href="Images/RQ1.png"><img src="Images/RQ1.png" alt="Results for RQ1" loading="lazy"></a><figcaption>Results for RQ1</figcaption></figure>
+<h3>RQ2. What type of issues typically takes longer to be fixed?</h3><p>‘Design’ PMD ruleset category takes longer to resolve. Unlike other PMD category, this requires going beyond one or few instructions, and ChatGPT has a limited understanding of the broader context and entirety of the codebase.</p><figure><a href="Images/RQ2.png"><img src="Images/RQ2.png" alt="Results for RQ2" loading="lazy"></a><figcaption>Results for RQ2</figcaption></figure>
+<h3>RQ3. To what extent was ChatGPT successful in addressing the students' debugging needs?</h3><p>Overall, this assignment helps cultivate analytical and critical thinking skills as students engage in the debugging process. In addition, it teaches students to be skeptical towards the use of ChatGPT by shedding light on the limitations of ChatGPT in identifying and solving problems. It highlights the importance of incorporating other traditional static analysis tools and techniques to improve the accuracy and efficiency of their predictions. Furthermore, the involvement of a human-in-the-loop, capable of comprehending code, can be highly valuable and desirable.</p>
+<div class="grid"><figure><a href="Images/zero-shot.png"><img src="Images/zero-shot.png" alt="Zero shot learning example" loading="lazy"></a><figcaption>Zero shot learning example</figcaption></figure><figure><a href="Images/one-shot.png"><img src="Images/one-shot.png" alt="One shot learning example" loading="lazy"></a><figcaption>One shot learning example</figcaption></figure><figure><a href="Images/few-shot.png"><img src="Images/few-shot.png" alt="Few shot learning example" loading="lazy"></a><figcaption>Few shot learning example</figcaption></figure></div>
+</article>
+</main>
+<footer><div class="wrap"><p>Questions? <a href="mailto:ealomar@stevens.edu">ealomar@stevens.edu</a> or <a href="mailto:mwmvse@rit.edu">mwmvse@rit.edu</a></p></div></footer>
 </body>
 </html>
