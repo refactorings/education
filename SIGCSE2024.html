@@ -1,159 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-180076082-1"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LLNHS5DT91"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
-  gtag('config', 'UA-180076082-1');
+  gtag('config', 'G-LLNHS5DT91');
 </script>
-
-  <title>Automating Source Code Refactoring in the Classroom</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-  <style>
-    /* Remove the navbar's default margin-bottom and rounded borders */
-    .navbar {
-      margin-bottom: 0;
-      border-radius: 0;
-    }
-
-    /* Set height of the grid so .sidenav can be 100% (adjust as needed) */
-    .row.content {height: 2500px}
-
-    /* Set gray background color and 100% height */
-    .sidenav {
-      padding-top: 20px;
-      background-color: #f1f1f1;
-      height: 100%;
-    }
-
-    /* Set black background color, white text and some padding */
-    footer {
-      background-color: #555;
-      color: white;
-      padding: 15px;
-    }
-
-    /* On small screens, set height to 'auto' for sidenav and grid */
-    @media screen and (max-width: 767px) {
-      .sidenav {
-        height: auto;
-        padding: 15px;
-      }
-      .row.content {height:auto;}
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automating Source Code Refactoring in the Classroom</title>
+<meta name="description" content="Teaching refactoring with JDeodorant: materials and paper.">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<nav class="navbar navbar-inverse">
-  <div class="container-fluid">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-    </div>
-<div class="collapse navbar-collapse" id="myNavbar">
-      <ul class="nav navbar-nav">
-        <li class="active"><a href="index.html">Home</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
-<div class="container-fluid text-center">
-  <div class="row content">
-
-   <div class="col-sm-2 sidenav">
-     <h3>Artifacts</h3>
-     <div class="well">
-        <p></p>
-       <p><a href="./Data/Assignment.pdf">Assignment</a></p>
-    </div>
-	<div class="well">
-        <p></p>
-      <p><a href="./Data/StatisticalTest.ipynb">Statistical Tests</a></p>
-    </div>
-	<div>
-        <p></p>
-    </div>
-    </div>
-
-
-
-
-    <div class="col-sm-8 text-left">
-      <h1> Automating Source Code Refactoring in the Classroom</h1>
-      <hr>
-      <p>Refactoring is the practice of improving software quality without
-altering its external behavior. Developers intuitively refactor their
-code for multiple purposes, such as improving program comprehen-
-sion, reducing code complexity, dealing with technical debt, and
-removing code smells. However, no prior studies have exposed the
-students to an experience of the process of antipatterns detection
-and refactoring correction, and provided students with toolset to
-practice it. To understand and increase the awareness of refactor-
-ing concepts, in this paper, we aim to reflect on our experience
-with teaching refactoring and how it helps students become more
-aware of bad programming practices and the importance of cor-
-recting them via refactoring. This paper discusses the results of
-an experiment in the classroom that involved carrying out various
-refactoring activities for the purpose of removing antipatterns using
-JDeodorant, an Eclipse plugin that supports antipatterns detection
-and refactoring. The results of the qualitative analysis with 171
-students show that students tend to appreciate the idea of learning
-refactoring and are satisfied with various aspects of the JDeodorant
-plugin’s operation. Through this experiment, refactoring can turn
-into a vital part of the computing educational plan. We envision our
-findings enabling educators to support students with refactoring
-tools tuned towards safer and trustworthy refactoring.</p>
-</br>
-<div class="videos-container">
-                <h3 style="text-decoration: underline">How to use JDeodorant?</h3>
-				<iframe width="560" height="315" src="https://www.youtube.com/embed/Let7xQtb_hE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div></br>
-<hr>
-<p>If you are interested to learn more about the process we followed, please refer to our paper.</p>
-
-<div class="container">
-  <div class="row">
-    <div class="col-sm-12">
-      <div class="panel panel-danger">
-        <div class="panel-heading"> JDeodorant in action showing the identified Feature Envy bad smell and the recommended Move Method refactoring.</div>
-        <div class="panel-body"><img src="./Images/JD.png" class="img-responsive" style="width:95%" alt="Image"></div>
-        <div class="panel-footer"></div>
-      </div>
-    </div>
-  </div>
-</div>
-<hr>
-<div class="container">
-  <div class="row">
-    <div class="col-sm-12">
-      <div class="panel panel-danger">
-        <div class="panel-heading">The list of open-source projects used in the
-assignment.</div>
-        <div class="panel-body"><img src="./Images/Project.png" class="img-responsive" style="width:95%" alt="Image"></div>
-        <div class="panel-footer"></div>
-      </div>
-    </div>
-  </div>
-</div>
-<hr>
-    
-  </div>
-</div>
-
-<footer class="container-fluid text-center">
-  <p></p>
-</footer>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Computing Education Research</a>
+<nav aria-label="Main"><a href="index.html">Core research</a><a href="https://smilevo.github.io/self-affirmed-refactoring/">Other research</a></nav>
+</div></header>
+<main id="main">
+<section class="hero small"><div class="wrap narrow"><h1>Automating Source Code Refactoring in the Classroom</h1><p class="links"><a href="Preprint/SIGCSE24-preprint.pdf">Paper (PDF)</a><a href="Data/Assignment.pdf">Assignment</a><a href="Data/StatisticalTest.ipynb">Statistical tests</a></p></div></section>
+<article class="wrap narrow"><h2>Abstract</h2><p>Refactoring is the practice of improving software quality without altering its external behavior. Developers intuitively refactor their code for multiple purposes, such as improving program comprehension, reducing code complexity, dealing with technical debt, and removing code smells. However, no prior studies have exposed the students to an experience of the process of antipattern detection and refactoring correction and provided students with the toolset to practice it. To understand and increase the awareness of refactoring concepts, in this paper, we aim to reflect on our experience with teaching refactoring and how it helps students become more aware of bad programming practices and the importance of correcting them via refactoring. This paper discusses the results of an experiment in the classroom that involved carrying out various refactoring activities for the purpose of removing antipatterns using JDeodorant, an Eclipse plugin that supports antipatterns detection and refactoring. The results of the qualitative analysis with 171 students show that students tend to appreciate the idea of learning refactoring and are satisfied with various aspects of the JDeodorant plugin’s operation. Through this experiment, refactoring can turn into a vital part of the computing educational plan. We envision our findings enabling educators to support students with refactoring tools tuned towards safer and trustworthy refactoring.</p>
+<h2>How to use JDeodorant?</h2><iframe class="video" src="https://www.youtube.com/embed/Let7xQtb_hE" title="How to use JDeodorant?" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+<p>If you are interested to learn more about the process we followed, please refer to our <a href="Preprint/SIGCSE24-preprint.pdf">paper</a>.</p>
+<figure><a href="Images/JD.png"><img src="Images/JD.png" alt="JDeodorant in action showing the identified Feature Envy bad smell and the recommended Move Method refactoring." loading="lazy"></a><figcaption>JDeodorant in action showing the identified Feature Envy bad smell and the recommended Move Method refactoring.</figcaption></figure>
+<figure><a href="Images/Project.png"><img src="Images/Project.png" alt="The list of open-source projects used in the assignment." loading="lazy"></a><figcaption>The list of open-source projects used in the assignment.</figcaption></figure>
+</article>
+</main>
+<footer><div class="wrap"><p>Questions? <a href="mailto:ealomar@stevens.edu">ealomar@stevens.edu</a> or <a href="mailto:mwmvse@rit.edu">mwmvse@rit.edu</a></p></div></footer>
 </body>
 </html>
